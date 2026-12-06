@@ -25,7 +25,7 @@ Frontend URL: http://localhost:5173
 
 The local frontend uses `http://localhost:5000/api` by default. Production client builds require an explicit HTTPS `VITE_API_URL` ending in `/api`; set it in the build environment or a client-side Vite env file. Do not rely on the local fallback for deployment.
 
-See [DEPLOYMENT.md](./DEPLOYMENT.md) for the Render Blueprint and production environment-variable requirements, and [RAILWAY_DEPLOYMENT.md](./RAILWAY_DEPLOYMENT.md) for Railway setup.
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for the Render Blueprint and production environment-variable requirements.
 
 ## Notes
 

@@ -32,8 +32,10 @@ production URL values. Configure the API's actual public origin as
 2. Select a Render region near the Atlas cluster before creating the API
    service. Render's default region is Oregon and a service's region cannot be
    changed after creation.
-3. Select and approve the API compute plan and its cost. The Blueprint leaves
-   the plan unspecified; Render applies its default for a new web service.
+3. Confirm the free-tier settings in `render.yaml`. The Blueprint sets
+   `plan: free` for `medqueue-api` and uses Render's free static site runtime
+   for `medqueue-client` (free web services spin down after inactivity, which
+   pauses the in-process reminder worker until the service wakes).
 4. Create the API service first, then configure the resulting frontend and API
    origins in Render. Both services use manual environment variables so no
    URLs are guessed here.

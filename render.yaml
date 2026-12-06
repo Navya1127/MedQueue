@@ -2,6 +2,7 @@ services:
   - type: web
     name: medqueue-api
     runtime: node
+    plan: free
     rootDir: medqueue/server
     buildCommand: npm ci
     startCommand: npm start
